@@ -1,9 +1,10 @@
-import Button from "./Topics/ClickEvent/Button.jsx";
+import Counter from "./Topics/UpdaterFunction/Counter.jsx";
+
 function App() {
 
   return (
     <>
-      <Button />
+      <Counter />
     </>
   );
 }

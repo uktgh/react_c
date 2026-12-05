@@ -1,0 +1,6 @@
+updater function
+
+a function passed as an argument to setState() usually ex. setYear(arrow function)
+allow for safe updates based on the previous state
+used with multimple state updates and asynchronous functions
+good practice to use

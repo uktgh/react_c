@@ -1,0 +1,20 @@
+react hook
+
+special function that allows functional components to use react features without writing class components (react v16.8)
+(useState, useEffect, useContext, useReducer, useCallback ec..)
+
+
+.....................
+
+useState()
+
+a react hook that allows the  creation of a stateful variable and a settler function to update its value in the virtual DOM
+[name, setName]
+
+.....................
+
+onChange()
+
+event handler used primarly with form elements ex. <input>, <textarea>, <select>, <radio>
+
+triggers a function every time the value of the input changes
